@@ -1,0 +1,14 @@
+[book]
+title = "Билеты по проектированию информационных систем"
+language = "ru"
+src = "src"
+
+[build]
+create-missing = false
+
+[output.html]
+no-section-label = true
+sidebar-header-nav = true
+smart-punctuation = false
+additional-css = ["theme/ticket-nav.css"]
+additional-js = ["theme/ticket-nav.js"]

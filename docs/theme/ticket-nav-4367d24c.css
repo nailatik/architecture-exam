@@ -1,0 +1,16 @@
+.ticket-toggle {
+    background: none;
+    border: 0;
+    border-radius: 0.25rem;
+    color: inherit;
+    font: inherit;
+    min-width: 2rem;
+}
+
+.ticket-toggle span {
+    display: inline-block;
+}
+
+.ticket-toggle[aria-expanded="true"] span {
+    transform: rotate(90deg);
+}
