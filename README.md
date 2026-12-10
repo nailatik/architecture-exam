@@ -12,9 +12,4 @@
 mdbook serve --open
 ```
 
-Для GitHub Pages соберите книгу в `docs/`. В настройках Pages выберите публикацию из папки `/docs` ветки `main`.
-
-```sh
-mdbook build -d docs
-touch docs/.nojekyll
-```
+Для автоматической публикации один раз выберите **GitHub Actions** в **Settings → Pages → Build and deployment → Source**. После каждого пуша в `main` workflow **Publish mdBook** собирает и публикует книгу. Статус публикации виден во вкладке **Actions**.
